@@ -1,0 +1,6 @@
+file '/Users/suhanranjantripathy/project/video/M3_AnimationVideo_Eigenvalues_E25B070843/_Code/work/scene1_hook_composed.mp4'
+file '/Users/suhanranjantripathy/project/video/M3_AnimationVideo_Eigenvalues_E25B070843/_Code/work/scene2_intro_composed.mp4'
+file '/Users/suhanranjantripathy/project/video/M3_AnimationVideo_Eigenvalues_E25B070843/_Code/work/scene3_intuition_composed.mp4'
+file '/Users/suhanranjantripathy/project/video/M3_AnimationVideo_Eigenvalues_E25B070843/_Code/work/scene4_example_composed.mp4'
+file '/Users/suhanranjantripathy/project/video/M3_AnimationVideo_Eigenvalues_E25B070843/_Code/work/scene5_interpretation_composed.mp4'
+file '/Users/suhanranjantripathy/project/video/M3_AnimationVideo_Eigenvalues_E25B070843/_Code/work/scene6_summary_composed.mp4'
